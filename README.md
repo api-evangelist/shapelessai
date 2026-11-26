@@ -72,7 +72,7 @@ ShapelessAI provides an agentic social media automation platform that creates, d
 
 Everything profiled for ShapelessAI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/shapelessai/](https://apis.io/providers/shapelessai/)** — or go straight to one of the APIs or properties below.
 
-### APIs (39)
+### APIs (42)
 
 - [ShapelessAI Ads API](https://apis.io/apis/shapelessai/shapelessai-ads-api/) — The Ads API from ShapelessAI — 1 operation(s) for ads.
 - [ShapelessAI Brain API](https://apis.io/apis/shapelessai/shapelessai-brain-api/) — The Brain API from ShapelessAI — 2 operation(s) for brain.
@@ -113,10 +113,19 @@ Everything profiled for ShapelessAI is published on APIs.io rather than in this 
 - [ShapelessAI Speech API](https://apis.io/apis/shapelessai/shapelessai-speech-api/) — The Speech API from ShapelessAI — 1 operation(s) for speech.
 - [ShapelessAI Thumbnails API](https://apis.io/apis/shapelessai/shapelessai-thumbnails-api/) — The Thumbnails API from ShapelessAI — 1 operation(s) for thumbnails.
 - [ShapelessAI Trends API](https://apis.io/apis/shapelessai/shapelessai-trends-api/) — The Trends API from ShapelessAI — 1 operation(s) for trends.
+- [ShapelessAI Signatures API](https://apis.io/apis/shapelessai/shapelessai-signatures-api/) — The Signatures API from ShapelessAI — 2 operation(s) for signatures.
+- [ShapelessAI Tags API](https://apis.io/apis/shapelessai/shapelessai-tags-api/) — The Tags API from ShapelessAI — 2 operation(s) for tags.
+- [ShapelessAI Webhooks API](https://apis.io/apis/shapelessai/shapelessai-webhooks-api/) — The Webhooks API from ShapelessAI — 4 operation(s) for webhooks.
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Shapelessai Webhooks](https://apis.io/asyncapis/shapelessai/shapelessai-webhooks/)
 
 #### MCP servers (1)
 
@@ -130,10 +139,13 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [ShapelessAI Agentic Access](https://apis.io/agentic-access/shapelessai/shapelessai-agentic-access/)
 
-#### JSON Schema (14)
+#### JSON Schema (20)
 
 The data models the API reads and writes.
 
+- [ConnectLink](https://apis.io/schemas/shapelessai/shapelessai-connect-link/)
+- [ConnectLinkCreated](https://apis.io/schemas/shapelessai/shapelessai-connect-link-created/)
+- [ConnectionList](https://apis.io/schemas/shapelessai/shapelessai-connection-list/)
 - [GetApiPostsIdResponse](https://apis.io/schemas/shapelessai/shapelessai-get-api-posts-id-response/)
 - [IdentityExpandInput](https://apis.io/schemas/shapelessai/shapelessai-identity-expand-input/)
 - [IdentityGraphEvent](https://apis.io/schemas/shapelessai/shapelessai-identity-graph-event/)
@@ -148,6 +160,9 @@ The data models the API reads and writes.
 - [PostCreate](https://apis.io/schemas/shapelessai/shapelessai-post-create/)
 - [PullEstimate](https://apis.io/schemas/shapelessai/shapelessai-pull-estimate/)
 - [PutApiMeEmailRequest](https://apis.io/schemas/shapelessai/shapelessai-put-api-me-email-request/)
+- [Queue](https://apis.io/schemas/shapelessai/shapelessai-queue/)
+- [QueueConfig](https://apis.io/schemas/shapelessai/shapelessai-queue-config/)
+- [ToolResult](https://apis.io/schemas/shapelessai/shapelessai-tool-result/)
 
 #### JSON-LD (1)
 
